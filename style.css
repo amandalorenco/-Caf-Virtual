@@ -1,0 +1,44 @@
+body {
+  background-color: #f5f0e6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h5 {
+  color: #4a2c2a;
+}
+
+footer {
+  background-color: #2d1e1c !important;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-primary {
+  background-color: #6f4e37;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #5a3d2a;
+}
+
